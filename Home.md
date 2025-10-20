@@ -36,9 +36,54 @@ GridZone blends classic arcade gameplay with modern rendering, camera, and post-
 - HTML/CSS (UI, vignettes, transitions)
 - GitHub Pages (hosting)
 
-## Controls
-- Keyboard: A/D or ←/→ (move), Space (start), Esc (pause), J or F11 (fullscreen)
-- Gamepad: Left stick/D-pad (move), Start/Any button (start), Select (pause)
+## Controls — Keyboard
+
+- Movement: A / D or Left / Right Arrow
+- Start Game: Space
+- Pause: Escape
+- Fullscreen: J (toggle). F11 also works via browser.
+- Super-Hard Reset (while paused): R
+- Performance Mode (toggle): P
+- Show/Hide FPS Counter: F
+- Music Previous Track: [
+- Music Next Track: ]
+
+Notes:
+- Fullscreen toggle uses an internal handler bound to J.
+- Reset (R) only triggers when the game is paused, to avoid accidental resets.
+- Performance Mode reduces resolution/effects based on internal `performanceSettings`.
+- FPS counter is a lightweight overlay for local testing.
+
+## Controls — Gamepad
+
+- Move: Left Stick or D-Pad
+- Start Game: Any button
+- Pause: Button 9 (Select/Back)
+- Rumble: Used on impacts when supported
+- Fullscreen: Use keyboard (J/F11) if needed
+
+## Music Player
+
+- Current tracks are preloaded from the `Music/` folder.
+- Controls:
+  - Previous track: [
+  - Next track: ]
+- Behavior:
+  - Remembers play/pause state across track changes
+  - Wraps across the playlist
+  - Volume tuned for in-game balance
+
+## System / Debug
+
+- Performance Mode (P): Toggles render scale and disables costlier passes per `performanceSettings`.
+- FPS Counter (F): Shows/hides small perf overlay.
+- Super-Hard Reset (R): Reloads the page to fully reset all state (only while paused).
+- Console logs are suppressed automatically on the live domain.
+
+Best Experience:
+- Fullscreen (J/F11)
+- Gamepad connected
+- Desktop Chrome/Edge/Safari/Firefox
 
 ## Gameplay Systems
 - Multi-ball: Spawns after a streak; camera and timing tuned to stay readable
