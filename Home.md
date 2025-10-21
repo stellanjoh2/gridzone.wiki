@@ -564,22 +564,6 @@ This guide walks through the complete development process for creating a 3D web 
 
 ## Roadmap
 
-### **Short Term**
-* **QoL Improvements**: Options menu (graphics/audio), high score system
-* **Polish Passes**: UI refinements, animation improvements
-* **Mobile Optimization**: Touch controls, responsive design
-
-### **Medium Term**
-* **New Game Modes**: Time Attack, Survival, Practice
-* **Content Expansion**: More power-ups, arenas, lighting themes
-* **AI Enhancement**: More challenging AI opponent
-
-### **Long Term**
-* **WebXR Exploration**: VR/AR support
-* **PWA Features**: Offline play, app installation
-* **Analytics Integration**: Player behavior tracking
-* **Multiplayer**: Online multiplayer support
-
 ---
 
 Built with ❤️ using Three.js and WebGL. Best experienced in fullscreen with a gamepad.
