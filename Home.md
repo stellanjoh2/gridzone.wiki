@@ -1,15 +1,3 @@
-# GridZone Wiki Update
-
-This file contains the complete updated wiki content for your GitHub repository. You can copy this content to your GitHub wiki at: https://github.com/stellanjoh2/gridzone/wiki
-
-## Instructions:
-1. Go to https://github.com/stellanjoh2/gridzone/wiki
-2. Edit the Home page
-3. Replace all content with the content below
-4. Save the page
-
----
-
 # GridZone®
 
 A modern 3D take on Pong with cinematic visuals, weighty audio, and a smooth feel. This is my first web development project, built with Three.js and pure JavaScript.
